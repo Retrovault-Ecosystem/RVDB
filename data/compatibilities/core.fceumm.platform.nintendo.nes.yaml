@@ -1,0 +1,35 @@
+id: compatibility.core.fceumm.platform.nintendo.nes
+type: compatibility
+name: FCEUmm / Nintendo Entertainment System Compatibility
+aliases: []
+relationships: {}
+metadata: {}
+subject: core.fceumm
+platform: platform.nintendo.nes
+playability: playable
+evidence:
+  - source: Libretro Docs — FCEUmm
+    url: https://docs.libretro.com/library/fceumm/
+    checked_at: "2026-10-10"
+    notes: >-
+      Official core documentation describes NES/Famicom emulation and NES
+      cartridge loading. This supports platform-level operational compatibility,
+      not a claim that every game, mapper or peripheral works.
+  - source: Libretro FCEUmm upstream README
+    url: https://github.com/libretro/libretro-fceumm/blob/master/README.md
+    checked_at: "2026-10-10"
+    notes: >-
+      The upstream project identifies the Libretro implementation and its
+      additional NES mapper support. No installed binary version was qualified.
+  - source: Libretro Core Info — FCEUmm
+    url: https://raw.githubusercontent.com/libretro/libretro-core-info/master/fceumm_libretro.info
+    checked_at: "2026-10-10"
+    notes: >-
+      Official core metadata identifies the NES core and its content extensions.
+      Metadata is corroborating knowledge, not a local installation check.
+notes: >-
+  Platform-level NES cartridge compatibility based on upstream documentation;
+  no specific software version or exhaustive game set is certified. This record
+  does not qualify local installation, configuration, controller/save behavior
+  or RetroVault product support. Famicom Disk System and peripheral qualification
+  are outside this claim. Existing RetroVault NES qualification remains separate.

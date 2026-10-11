@@ -1,0 +1,5 @@
+id: core.fceumm
+type: core
+name: FCEUmm
+source_repository: https://github.com/libretro/libretro-fceumm
+documentation: https://docs.libretro.com/library/fceumm/

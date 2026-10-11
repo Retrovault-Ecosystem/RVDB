@@ -9,6 +9,7 @@ relationships:
     - core.bsnes
     - core.snes9x
     - core.mesen
+    - core.fceumm
     - core.genesis.plus.gx
     - core.mupen64plus.next
     - core.mame

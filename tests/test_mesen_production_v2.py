@@ -52,6 +52,7 @@ def test_nes_supports_mesen_core():
         {},
     )["supports_core"] == [
         "core.mesen",
+        "core.fceumm",
     ]
 
 

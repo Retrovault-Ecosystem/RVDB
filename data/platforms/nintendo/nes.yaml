@@ -26,6 +26,7 @@ relationships:
 
   supports_core:
     - core.mesen
+    - core.fceumm
 
 metadata:
 

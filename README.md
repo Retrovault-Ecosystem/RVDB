@@ -1,8 +1,9 @@
 # RetroVault Database (RVDB)
 
 Current roadmap: **USQE — Usability, Scale and Qualified Expansion**.
-**Milestone #1 decision/documentation baseline complete; #2–#12 unstarted.** See [current ecosystem status](docs/current_milestone.md), which links the authoritative RetroVault USQE roadmap and decision baseline.
+**USQE #1–#4 complete in the ecosystem; #5 complete; #6–#12 unstarted.** See [current ecosystem status](docs/current_milestone.md), which links the authoritative RetroVault USQE roadmap and decision baseline.
 The original roadmap stays closed and protected; this is not Milestone #15.
+Milestone #5 adds FCEUmm/NES evidence and preserves existing IDs/schema. See the [ecosystem implementation record](https://github.com/Retrovault-Ecosystem/RetroVault/blob/feature/rvdb-foundation/docs/usqe_milestone5_compatibility.md).
 
 Original ecosystem roadmap status: **Milestone #14 and the approved 14-milestone roadmap COMPLETE**.
 See [current status and verification](docs/current_milestone.md) and [architecture](docs/architecture.md).

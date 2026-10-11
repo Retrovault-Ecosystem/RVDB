@@ -107,6 +107,7 @@ def test_mesen_nes_topology_remains_consistent():
         [],
     ) == [
         "core.mesen",
+        "core.fceumm",
     ]
 
     assert "core.mesen" in retroarch.get(

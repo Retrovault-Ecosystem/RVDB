@@ -72,11 +72,11 @@ def test_build_bundle_contains_all_entities(
 
     assert len(
         bundle["nodes"]
-    ) == 57
+    ) == 59
 
     assert len(
         bundle["edges"]
-    ) == 57
+    ) == 59
 
 
 def test_build_bundle_serializes_entity_data(
@@ -214,7 +214,7 @@ def test_build_bundle_is_cwd_independent(
 
     assert len(
         bundle["nodes"]
-    ) == 57
+    ) == 59
 
 
 def test_build_command_validates_fresh_source_before_export(monkeypatch, tmp_path):
@@ -295,4 +295,4 @@ def test_atomic_replacement_preserves_existing_access_mode(tmp_path):
     output.chmod(0o640)
     build_bundle(build_graph(load_entities()), output)
     assert stat.S_IMODE(output.stat().st_mode) == 0o640
-    assert len(json.loads(output.read_text())['nodes']) == 57
+    assert len(json.loads(output.read_text())['nodes']) == 59

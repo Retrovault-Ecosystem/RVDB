@@ -1,9 +1,10 @@
 # RVDB Current Milestone
 
 Current roadmap: **RetroVault + RVDB — Usability, Scale and Qualified Expansion (USQE)**.
-**USQE Milestone #1 is complete as a decision/documentation milestone. #2–#12 remain unstarted.**
+**USQE #1–#4 are complete in the ecosystem; #5 is complete; #6–#12 remain unstarted.**
 Authoritative planning documents are in RetroVault: [USQE roadmap](https://github.com/Retrovault-Ecosystem/RetroVault/blob/feature/rvdb-foundation/docs/usability_scale_qualified_expansion_roadmap.md) and [Milestone #1 decision baseline](https://github.com/Retrovault-Ecosystem/RetroVault/blob/feature/rvdb-foundation/docs/usqe_milestone1_decisions.md).
-Approved decisions are distinguished from pending measurements, fixture/device selections and future qualification. No production features or platform readiness were changed.
+Milestone #5 adds FCEUmm/NES evidence and preserves existing IDs/schema. See the [ecosystem implementation record](https://github.com/Retrovault-Ecosystem/RetroVault/blob/feature/rvdb-foundation/docs/usqe_milestone5_compatibility.md).
+Milestone #5 adds bounded FCEUmm knowledge without changing platform readiness. Future fixture/device selections and qualification remain pending.
 
 ## Original 14-milestone roadmap closure (historical, protected)
 

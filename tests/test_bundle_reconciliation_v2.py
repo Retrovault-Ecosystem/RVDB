@@ -44,7 +44,7 @@ def test_checked_in_bundle_matches_validated_source_and_deterministic_build(monk
     assert second.read_bytes() == first.read_bytes()
 
     data = json.loads(first.read_text())
-    assert len(data["nodes"]) == len(data["edges"]) == 57
+    assert len(data["nodes"]) == len(data["edges"]) == 59
     assert set(data["nodes"]) == set(data["edges"])
     for identity, node in data["nodes"].items():
         assert data["edges"][identity] == node.get("relationships", {})

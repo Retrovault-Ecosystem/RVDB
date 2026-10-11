@@ -1,6 +1,7 @@
 {
   "edges": {
     "compatibility.core.bsnes.platform.nintendo.snes": {},
+    "compatibility.core.fceumm.platform.nintendo.nes": {},
     "compatibility.core.genesis.plus.gx.platform.sega.game.gear": {},
     "compatibility.core.genesis.plus.gx.platform.sega.genesis": {},
     "compatibility.core.genesis.plus.gx.platform.sega.master.system": {},
@@ -10,6 +11,7 @@
     "compatibility.core.mupen64plus.next.platform.nintendo.n64": {},
     "compatibility.core.snes9x.platform.nintendo.snes": {},
     "core.bsnes": {},
+    "core.fceumm": {},
     "core.genesis.plus.gx": {},
     "core.mame": {},
     "core.mesen": {},
@@ -38,6 +40,7 @@
         "core.bsnes",
         "core.snes9x",
         "core.mesen",
+        "core.fceumm",
         "core.genesis.plus.gx",
         "core.mupen64plus.next",
         "core.mame"
@@ -149,7 +152,8 @@
     },
     "platform.nintendo.nes": {
       "supports_core": [
-        "core.mesen"
+        "core.mesen",
+        "core.fceumm"
       ]
     },
     "platform.nintendo.snes": {
@@ -226,6 +230,38 @@
       "playability": "playable",
       "relationships": {},
       "subject": "core.bsnes",
+      "type": "compatibility"
+    },
+    "compatibility.core.fceumm.platform.nintendo.nes": {
+      "aliases": [],
+      "evidence": [
+        {
+          "checked_at": "2026-10-10",
+          "notes": "Official core documentation describes NES/Famicom emulation and NES cartridge loading. This supports platform-level operational compatibility, not a claim that every game, mapper or peripheral works.",
+          "source": "Libretro Docs — FCEUmm",
+          "url": "https://docs.libretro.com/library/fceumm/"
+        },
+        {
+          "checked_at": "2026-10-10",
+          "notes": "The upstream project identifies the Libretro implementation and its additional NES mapper support. No installed binary version was qualified.",
+          "source": "Libretro FCEUmm upstream README",
+          "url": "https://github.com/libretro/libretro-fceumm/blob/master/README.md"
+        },
+        {
+          "checked_at": "2026-10-10",
+          "notes": "Official core metadata identifies the NES core and its content extensions. Metadata is corroborating knowledge, not a local installation check.",
+          "source": "Libretro Core Info — FCEUmm",
+          "url": "https://raw.githubusercontent.com/libretro/libretro-core-info/master/fceumm_libretro.info"
+        }
+      ],
+      "id": "compatibility.core.fceumm.platform.nintendo.nes",
+      "metadata": {},
+      "name": "FCEUmm / Nintendo Entertainment System Compatibility",
+      "notes": "Platform-level NES cartridge compatibility based on upstream documentation; no specific software version or exhaustive game set is certified. This record does not qualify local installation, configuration, controller/save behavior or RetroVault product support. Famicom Disk System and peripheral qualification are outside this claim. Existing RetroVault NES qualification remains separate.",
+      "platform": "platform.nintendo.nes",
+      "playability": "playable",
+      "relationships": {},
+      "subject": "core.fceumm",
       "type": "compatibility"
     },
     "compatibility.core.genesis.plus.gx.platform.sega.game.gear": {
@@ -489,6 +525,13 @@
       "name": "bsnes",
       "type": "core"
     },
+    "core.fceumm": {
+      "documentation": "https://docs.libretro.com/library/fceumm/",
+      "id": "core.fceumm",
+      "name": "FCEUmm",
+      "source_repository": "https://github.com/libretro/libretro-fceumm",
+      "type": "core"
+    },
     "core.genesis.plus.gx": {
       "id": "core.genesis.plus.gx",
       "name": "Genesis Plus GX",
@@ -599,6 +642,7 @@
           "core.bsnes",
           "core.snes9x",
           "core.mesen",
+          "core.fceumm",
           "core.genesis.plus.gx",
           "core.mupen64plus.next",
           "core.mame"
@@ -1219,7 +1263,8 @@
       "name": "Nintendo Entertainment System",
       "relationships": {
         "supports_core": [
-          "core.mesen"
+          "core.mesen",
+          "core.fceumm"
         ]
       },
       "release_year": 1983,

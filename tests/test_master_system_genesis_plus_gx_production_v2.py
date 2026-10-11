@@ -171,6 +171,7 @@ def test_retroarch_launches_reused_core_without_new_frontend_edge():
         "core.bsnes",
         "core.snes9x",
         "core.mesen",
+        "core.fceumm",
         CORE_ID,
         "core.mupen64plus.next",
         "core.mame",

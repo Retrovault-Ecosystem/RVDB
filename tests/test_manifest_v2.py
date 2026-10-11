@@ -116,14 +116,14 @@ def test_manifest_contains_entity_statistics(
         statistics[
             "total_entities"
         ]
-        == 57
+        == 59
     )
 
     assert statistics[
         "by_type"
     ] == {
-        "compatibility": 9,
-        "core": 6,
+        "compatibility": 10,
+        "core": 7,
         "emulator": 2,
         "frontend": 1,
         "developer": 2,
