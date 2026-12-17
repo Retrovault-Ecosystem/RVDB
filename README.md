@@ -288,16 +288,17 @@ The repository intentionally does not include a `LICENSE` file at this
 checkpoint. A future release may add a license after the project's
 licensing policy is formally decided.
 
-## Ecosystem milestone status
+## Historical ecosystem Milestone #2 checkpoint
 
 **Milestone #2 — RVDB source/bundle reconciliation — COMPLETE.**
 
-Canonical YAML and the generated bundle now contain the same 57 entities.
-RetroVault's local runtime copy is byte-identical. See the
+At that checkpoint, canonical YAML and the generated bundle contained the same
+57 entities, and RetroVault's local runtime copy was byte-identical. See the
 [reconciliation and synchronization procedure](docs/architecture.md#milestone-2--rvdb-sourcebundle-reconciliation)
 and [formal closure record](docs/current_milestone.md#ecosystem-milestone-2--rvdb-sourcebundle-reconciliation--complete).
 
 The source-parity regression prevents stale tracked bundle output from passing
 RVDB's tests. RetroVault's copy remains Git-ignored runtime data and requires the
 explicit synchronization check. Milestone #1 remains complete; its deferred bundle
-discrepancy is resolved by Milestone #2. Milestone #3 has not started.
+discrepancy was resolved by Milestone #2. The statement that Milestone #3 had not
+started describes that historical checkpoint; current ecosystem status is above.
